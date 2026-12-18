@@ -16,7 +16,9 @@
 
 ## About me
 
-I'm a B.Tech IT student at NSUT, based in Sohar, Oman. I like building tools that make technology easier and safer for the people using it. My major project looks at how people supervise AI coding agents, and why they stop reading approval prompts after a while.
+I'm a B.Tech IT student at NSUT. I like building tools that make technology easier and safer for the people using it. My major project looks at how people supervise AI coding agents, and why they stop reading approval prompts after a while.
+
+Having project ideas is great. Actually building them is the expensive part, and I'm always working on the next one.
 
 **Currently**
 
