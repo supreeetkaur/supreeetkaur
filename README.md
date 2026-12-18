@@ -1,9 +1,9 @@
-<h3 align="center">Making AI agents safer for people to supervise</h3>
+<h3 align="center">Building tools that make technology easier to use</h3>
 
 <p align="center">
   B.Tech in Information Technology · Netaji Subhas University of Technology (NSUT), Delhi
   <br />
-  Python · FastAPI · TypeScript · Human-AI oversight
+  Python · JavaScript · React · Node.js · Developer tools
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## About me
 
-I'm a B.Tech IT student at NSUT. I like building tools that make technology easier and safer for the people using it. My major project looks at how people supervise AI coding agents, and why they stop reading approval prompts after a while.
+I'm a B.Tech IT student at NSUT. I like building tools that make technology easier for the people using it.
 
 Having project ideas is great. Actually building them is the expensive part, and I'm always working on the next one.
 
@@ -39,16 +39,16 @@ Having project ideas is great. Actually building them is the expensive part, and
       <sub>Python · FastAPI · Docker · SQLite</sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/supreeetkaur/IoT-NPTEL">NPTEL IoT Practice</a></h4>
-      <p>A single-page practice site for the NPTEL course "Introduction to Internet of Things", with the assignments, unique past-year questions, shuffled tests, search and a personal list of mistakes to revise.</p>
-      <sub>HTML · JavaScript</sub>
+      <h4><a href="https://github.com/supreeetkaur/dsaplanner">DSA Planner</a></h4>
+      <p>A planner for data structures and algorithms practice, with a separate frontend and backend.</p>
+      <sub>TypeScript</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/supreeetkaur/dsaplanner">DSA Planner</a></h4>
-      <p>A planner for data structures and algorithms practice, with a separate frontend and backend.</p>
-      <sub>TypeScript</sub>
+      <h4><a href="https://github.com/supreeetkaur/IoT-NPTEL">NPTEL IoT Practice</a></h4>
+      <p>A single-page practice site for the NPTEL course "Introduction to Internet of Things", with the assignments, unique past-year questions, shuffled tests, search and a personal list of mistakes to revise.</p>
+      <sub>HTML · JavaScript</sub>
     </td>
     <td width="50%" valign="top">
       <h4>Open source</h4>
