@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://supreeetkaur.github.io"><img src="https://img.shields.io/badge/Website-supreeetkaur.github.io-6f9a4c?style=flat-square&logo=googlechrome&logoColor=white" alt="Website: supreeetkaur.github.io" /></a>
   <a href="https://www.linkedin.com/in/supreetkaur-nsut/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/supreeetkaur/btp"><img src="https://img.shields.io/badge/Major%20project-Ask%20Less%2C%20Undo%20More-24292f?style=flat-square&logo=github&logoColor=white" alt="Major project: Ask Less, Undo More" /></a>
   <img src="https://komarev.com/ghpvc/?username=supreeetkaur&label=Profile%20views&color=0a66c2&style=flat-square" alt="Profile views" />
