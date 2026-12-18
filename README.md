@@ -1,33 +1,28 @@
-## About me
+<h3 align="center">Making AI agents safer for people to supervise</h3>
 
-- B.Tech in Information Technology at **Netaji Subhas University of Technology (NSUT)**, Delhi
-- Based in Sohar, Oman
-- Major project: **[Ask Less, Undo More](https://github.com/supreeetkaur/btp)**, reversibility-first oversight for AI coding agents, tested with a real user study
-- Building with **Python & FastAPI**, plus **TypeScript** on the web
-- Making study tools, like a practice site for the NPTEL IoT course
-- Exploring open source: **Perses**, **CHAOSS 8Knot** and **Ordewell**
+<p align="center">
+  B.Tech in Information Technology · Netaji Subhas University of Technology (NSUT), Delhi
+  <br />
+  Python · FastAPI · TypeScript · Human-AI oversight
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/supreetkaur-nsut/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/supreeetkaur/btp"><img src="https://img.shields.io/badge/Major%20project-Ask%20Less%2C%20Undo%20More-24292f?style=flat-square&logo=github&logoColor=white" alt="Major project: Ask Less, Undo More" /></a>
+  <img src="https://komarev.com/ghpvc/?username=supreeetkaur&label=Profile%20views&color=0a66c2&style=flat-square" alt="Profile views" />
+</p>
 
 ---
 
-## Tech stack
+## About me
 
-**Languages**
+I'm a B.Tech IT student at NSUT, based in Sohar, Oman. I like building tools that make technology easier and safer for the people using it. My major project looks at how people supervise AI coding agents, and why they stop reading approval prompts after a while.
 
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,html,css&perline=8" alt="Python, TypeScript, JavaScript, HTML, CSS" /></a>
+**Currently**
 
-**Frameworks & data**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,sqlite,nodejs,react&perline=8" alt="FastAPI, SQLite, Node.js, React" /></a>
-
-**Analysis**
-
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white" alt="Matplotlib" />
-
-**Tools**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode&perline=8" alt="Docker, Git, GitHub, Linux, VS Code" /></a>
+- Working on my major project, **[Ask Less, Undo More](https://github.com/supreeetkaur/btp)**, and its user study
+- Exploring open source: **Perses**, **CHAOSS 8Knot** and **Ordewell**
+- Building with **Python & FastAPI**, plus **TypeScript** on the web
 
 ---
 
@@ -66,6 +61,28 @@
 
 ---
 
+## Tech stack
+
+**Languages**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,html,css&perline=8" alt="Python, TypeScript, JavaScript, HTML, CSS" /></a>
+
+**Frameworks & data**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,sqlite,nodejs,react&perline=8" alt="FastAPI, SQLite, Node.js, React" /></a>
+
+**Analysis**
+
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white" alt="Matplotlib" />
+
+**Tools**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode&perline=8" alt="Docker, Git, GitHub, Linux, VS Code" /></a>
+
+---
+
 ## Contributions
 
 <picture>
@@ -73,10 +90,3 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/supreeetkaur/supreeetkaur/output/github-snake.svg" />
   <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/supreeetkaur/supreeetkaur/output/github-snake-dark.svg" />
 </picture>
-
----
-
-## Connect
-
-<a href="https://github.com/supreeetkaur"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/supreetkaur-nsut/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
