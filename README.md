@@ -66,8 +66,17 @@
 
 ---
 
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supreeetkaur/supreeetkaur/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/supreeetkaur/supreeetkaur/output/github-snake.svg" />
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/supreeetkaur/supreeetkaur/output/github-snake-dark.svg" />
+</picture>
+
+---
+
 ## Connect
 
 <a href="https://github.com/supreeetkaur"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- LinkedIn: put in your profile link, then delete the comment markers at the start and end of the next line -->
-<!-- <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
+<a href="https://www.linkedin.com/in/supreetkaur-nsut/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
