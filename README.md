@@ -24,7 +24,7 @@ Having project ideas is great. Actually building them is the expensive part, and
 **Currently**
 
 - Working on my major project, **[Ask Less, Undo More](https://github.com/supreeetkaur/btp)**, and its user study
-- Contributing to open source: first pull request **[merged into Ordewell](https://github.com/ordewell/ordewell/pull/529)**, now exploring **Perses** and **CHAOSS 8Knot**
+- Contributing to open source: pull requests merged into **[Ordewell](https://github.com/ordewell/ordewell/pull/529)** and **[Perses](https://github.com/perses/plugins/pull/1025)**, now exploring **CHAOSS 8Knot**
 - Building with **Python & FastAPI**, plus **TypeScript** on the web
 
 ---
@@ -56,8 +56,10 @@ Having project ideas is great. Actually building them is the expensive part, and
         <a href="https://github.com/ordewell/ordewell">Ordewell</a>, an AI coding-agent orchestrator: <a href="https://github.com/ordewell/ordewell/pull/529">PR #529, merged</a>. Keeps API keys out of shell history by reading them from a hidden prompt or a pipe, with new tests
       </p>
       <p>
+        <a href="https://github.com/perses/plugins">Perses</a>, CNCF monitoring dashboards: <a href="https://github.com/perses/plugins/pull/1025">PR #1025, merged</a>. Fixes a formatter that broke some valid queries, with 8 new tests
+      </p>
+      <p>
         Also exploring:<br />
-        <a href="https://github.com/perses/plugins">Perses plugins</a>: core and community plugins for the CNCF dashboard tool<br />
         <a href="https://github.com/chaoss/8Knot">CHAOSS 8Knot</a>: open-source community health visualizations
       </p>
       <sub>TypeScript · Python</sub>
