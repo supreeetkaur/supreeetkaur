@@ -7,16 +7,16 @@
 
 #
 
-I build **🌍 web apps** and **🛠️ developer tools**, and I care about making technology easier for the people using it.
+I build **web apps** and ** developer tools**, and I care about making technology easier for the people using it.
 
-- 🎓 Final-year B.Tech in Information Technology at NSUT, Delhi
-- 🏭 Former Full Stack Developer Intern at Jindal Steel, where I took a rolling mill's defect reporting off paper
-- 🧠 Working on my major project, [Ask Less, Undo More](https://github.com/supreeetkaur/btp): AI agents that stop asking about things you can undo
-- ⛵ Open source: merged into [Ordewell](https://github.com/ordewell/ordewell/pull/529) (released in v0.17.9) and [Perses](https://github.com/perses/plugins/pull/1025)
-- 💼 Open to software engineering roles
-- 🌐 More about me: [supreeetkaur.github.io](https://supreeetkaur.github.io)
-- 🎉 Let's connect on [LinkedIn](https://www.linkedin.com/in/supreetkaur-nsut/)
-- 🍵 Matcha first, code later
+- Final-year B.Tech in Information Technology at NSUT, Delhi
+- Former Full Stack Developer Intern at Jindal Steel, where I took a rolling mill's defect reporting off paper
+- Working on my major project, [Ask Less, Undo More](https://github.com/supreeetkaur/btp): AI agents that stop asking about things you can undo
+- Open source: merged into [Ordewell](https://github.com/ordewell/ordewell/pull/529) (released in v0.17.9) and [Perses](https://github.com/perses/plugins/pull/1025)
+- Open to software engineering roles
+- More about me: [supreeetkaur.github.io](https://supreeetkaur.github.io)
+- Let's connect on [LinkedIn](https://www.linkedin.com/in/supreetkaur-nsut/)
+- Matcha first, code later
 
 🕵️ Take a look at my repositories and let's get in touch!
 
